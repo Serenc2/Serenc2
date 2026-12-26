@@ -5,17 +5,21 @@ I work in security operations. When an alert comes in, I compare logs from diffe
 <details>
 <summary>Türkçe</summary>
 
-Siber güvenlik alanında çalışıyorum. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli hazırladığım raporları Python ile otomatikleştiriyorum.
+Siber güvenlik alanında çalışıyorum. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli raporları Python ile otomatikleştiriyorum. Web uygulamalarında PHP ve SQL kullanıyorum. Dil modellerini değerlendirirken aynı soruyu farklı biçimlerde sorup yanıtları karşılaştırıyorum.
 
 Flipper Zero ve Flipper One için **GhostBoard R2** adlı bir kart üzerinde çalışıyorum. ESP32-C6 tabanlı bu kartın bağlantı şemasını, lehim kılavuzunu ve test günlüğünü hazırlıyorum. Sonuçları burada paylaşmayı planlıyorum.
 
+Flipper One için [test kapsamı çalışmasını](https://github.com/flipperdevices/flipperone-testing/issues/17) takip ediyorum. Bir testi tekrarlamak için hangi kartın, yazılım sürümünün ve ekipmanın gerektiğini belgelemek istiyorum.
+
 **Doğal Yaşam** uygulamasını çalıştığım kurum için geliştirdim.
 
-Web siteleri geliştirerek ve sunucu kurarak işe başladım. Daha sonra mobil cihazlarda donanım ve bağlantı sorunlarını araştırdım. iOS ve macOS destek ekibini yönettim, ekibe katılan teknisyenlere eğitim verdim.
+Mesleğe web siteleri geliştirerek ve sunucu kurarak başladım. Daha sonra mobil cihazlarda donanım ve bağlantı sorunlarını araştırdım. iOS ve macOS destek ekibini yönettim, ekibe katılan teknisyenlere eğitim verdim.
 
 Kendi işimde özel tasarım ve 3B baskı siparişleriyle ilgileniyor, çevrimiçi mağazayı ve bütçeyi yönetiyorum.
 
 Siber güvenlik alanında MYK Seviye 5 belgem var. Daha önce ekonomi eğitimi aldım. Şu anda Küresel ve Uluslararası İlişkiler bölümünde İngilizce eğitim görüyorum.
+
+Ana dilim Türkçe. İngilizce konuşuyorum ve temel düzeyde Lehçe, Yunanca ve Almanca biliyorum.
 
 Boş zamanlarımda elektro gitar çalıyorum. Konser ve festivallerde ses ve görüntü ekibinde de çalıştım.
 
@@ -40,6 +44,10 @@ I left the read/write check open in my log. To close it, I need to write a file 
 
 I developed this application for my employer.
 
+## Open source interests
+
+I'm interested in [mapping test coverage for Flipper One](https://github.com/flipperdevices/flipperone-testing/issues/17). For each test, I'd like to know which board and software build it ran on and what I'd need to repeat it on my bench.
+
 ## Technical background
 
 I started out building websites, setting up servers, and troubleshooting email and hosting problems.
@@ -54,7 +62,7 @@ I later moved into mobile support, diagnosing hardware and connectivity faults. 
 | Infrastructure | Linux, Windows, TCP/IP, server hardware, backups |
 | AI and language models | Prompt design, LLM response evaluation |
 
-Alongside my work in IT, I run a 3D design and printing business. I handle custom orders, manage the online shop, and keep track of the budget.
+I also run a 3D design and printing business, managing custom orders, online sales, and the budget.
 
 ## Education and languages
 
