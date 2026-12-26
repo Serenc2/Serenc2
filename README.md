@@ -11,7 +11,7 @@ Flipper Zero ve Flipper One için **GhostBoard R2** adlı bir kart üzerinde ça
 
 Flipper One için [test kapsamı çalışmasını](https://github.com/flipperdevices/flipperone-testing/issues/17) takip ediyorum. Bir testi tekrarlamak için hangi kartın, yazılım sürümünün ve ekipmanın gerektiğini belgelemek istiyorum.
 
-**Doğal Yaşam** uygulamasını çalıştığım kurum için geliştirdim.
+Geliştirdiğim **Doğal Yaşam** uygulamasıyla ziyaretçiler yerel haritadan yararlanarak parkta yollarını bulabiliyor ve gördükleri hayvanlar hakkında bilgi edinebiliyor.
 
 Mesleğe web siteleri geliştirerek ve sunucu kurarak başladım. Daha sonra mobil cihazlarda donanım ve bağlantı sorunlarını araştırdım. iOS ve macOS destek ekibini yönettim, ekibe katılan teknisyenlere eğitim verdim.
 
@@ -42,7 +42,7 @@ I left the read/write check open in my log. To close it, I need to write a file 
 
 ### Doğal Yaşam
 
-I developed this application for my employer.
+I built this app for park visitors. They can explore the park using a built-in map and read about the animals they see along the way.
 
 ## Open source interests
 
