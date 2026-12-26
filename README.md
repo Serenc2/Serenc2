@@ -1,35 +1,67 @@
 # Poseidon
 
-I work in security operations. Most of my day involves reading logs, checking alerts, and piecing together what happened across different systems. I use Python to automate recurring reports.
+I work in security operations. When an alert comes in, I compare logs from different systems to piece together what happened. I use Python to automate recurring reports.
 
-I got my start building websites, setting up servers, and troubleshooting hosting problems. That background still comes in handy when I need to work out whether a problem started in an application, on a server, or somewhere on the network.
+<details>
+<summary>Türkçe</summary>
+
+Siber güvenlik alanında çalışıyorum. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli hazırladığım raporları Python ile otomatikleştiriyorum.
+
+Flipper Zero ve Flipper One için **GhostBoard R2** adlı bir kart üzerinde çalışıyorum. ESP32-C6 tabanlı bu kartın bağlantı şemasını, lehim kılavuzunu ve test günlüğünü hazırlıyorum. Sonuçları burada paylaşmayı planlıyorum.
+
+**Doğal Yaşam** uygulamasını çalıştığım kurum için geliştirdim.
+
+Web siteleri geliştirerek ve sunucu kurarak işe başladım. Daha sonra mobil cihazlarda donanım ve bağlantı sorunlarını araştırdım. iOS ve macOS destek ekibini yönettim, ekibe katılan teknisyenlere eğitim verdim.
+
+Kendi işimde özel tasarım ve 3B baskı siparişleriyle ilgileniyor, çevrimiçi mağazayı ve bütçeyi yönetiyorum.
+
+Siber güvenlik alanında MYK Seviye 5 belgem var. Daha önce ekonomi eğitimi aldım. Şu anda Küresel ve Uluslararası İlişkiler bölümünde İngilizce eğitim görüyorum.
+
+Boş zamanlarımda elektro gitar çalıyorum. Konser ve festivallerde ses ve görüntü ekibinde de çalıştım.
+
+</details>
 
 ## Projects
 
 ### GhostBoard R2
 
-I'm working on an ESP32-C6 board as part of my Flipper Zero and Flipper One projects. I've been checking the wiring against the firmware, documenting the soldering layout, and recording what I see over USB. I keep a separate list of connections that still need bench testing.
+GhostBoard is an ESP32-C6 board I'm working on for Flipper Zero and Flipper One. I've drawn the wiring diagram and put together a soldering guide. I plan to publish the build notes and test results here.
 
-I plan to share the build notes and test results here once I've checked them on the hardware.
+<details>
+<summary>From the bench log · Checking the SD card</summary>
+
+After restarting the board, I read the SPI pin assignments over USB and compared them with the wiring diagram. They matched.
+
+I left the read/write check open in my log. To close it, I need to write a file to the card, read it back, and compare the result with the original.
+
+</details>
 
 ### Doğal Yaşam
 
-I developed the Doğal Yaşam application for my employer.
+I developed this application for my employer.
 
 ## Technical background
 
-Before moving into security, I diagnosed hardware and connectivity issues on mobile devices and later led a support team working on iOS and macOS. I trained new technicians and followed up on cases that needed engineering review.
+I started out building websites, setting up servers, and troubleshooting email and hosting problems.
+
+I later moved into mobile support, diagnosing hardware and connectivity faults. As an iOS and macOS support team lead, I trained new technicians and followed up on cases that needed engineering review.
 
 | Area | What I work with |
 | --- | --- |
 | Security operations | SIEM, log analysis, event correlation, alert triage |
-| Scripting and reporting | Python, SQL, Excel |
+| Reporting and automation | Python, SQL, Excel |
 | Web development | PHP, HTML, XML, phpMyAdmin, web hosting |
-| Systems and networks | Linux, Windows, server hardware, TCP/IP, backups |
-| AI and language models | Prompt design and evaluation of LLM responses |
+| Infrastructure | Linux, Windows, TCP/IP, server hardware, backups |
+| AI and language models | Prompt design, LLM response evaluation |
 
-**Qualification** · MYK Vocational Qualification in Cybersecurity, Level 5
+Alongside my work in IT, I run a 3D design and printing business. I handle custom orders, manage the online shop, and keep track of the budget.
 
-## Beyond IT
+## Education and languages
 
-I manage custom 3D design and printing projects. I also play electric guitar and have worked backstage on sound and video systems at concerts and festivals.
+I hold a **Level 5 MYK vocational qualification in cybersecurity**. I studied economics and am now studying Global and International Relations in English.
+
+Turkish is my first language. I also speak English and know some Polish, Greek, and German.
+
+## Music
+
+I play electric guitar. I've also worked backstage on sound and video at concerts and festivals.
