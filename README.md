@@ -66,6 +66,10 @@ I also run a 3D design and printing business, managing custom orders, online sal
 
 ## Education and languages
 
+<a href="https://www.credly.com/badges/0efe510b-dbef-4497-91cb-efba24a089db/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker badge" width="100"></a>
+
+[Cisco Ethical Hacker](https://www.credly.com/badges/0efe510b-dbef-4497-91cb-efba24a089db/public_url) · December 2026
+
 I hold a **Level 5 MYK vocational qualification in cybersecurity**. I studied economics and am now studying Global and International Relations in English.
 
 Turkish is my first language. I also speak English and know some Polish, Greek, and German.
