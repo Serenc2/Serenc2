@@ -1,17 +1,15 @@
 # Poseidon
 
-I work in security operations. When an alert comes in, I compare logs from different systems to piece together what happened. I use Python to automate recurring reports.
+I work in security operations and hold the **Cisco Ethical Hacker** badge. When an alert comes in, I compare logs from different systems to piece together what happened. I use Python to automate recurring reports.
 
 <details>
 <summary>Türkçe</summary>
 
-Siber güvenlik alanında çalışıyorum. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli raporları Python ile otomatikleştiriyorum. Web uygulamalarında PHP ve SQL kullanıyorum. Dil modellerini değerlendirirken aynı soruyu farklı biçimlerde sorup yanıtları karşılaştırıyorum.
+Siber güvenlik alanında çalışıyorum ve **Cisco Ethical Hacker** rozetine sahibim. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli raporları Python ile otomatikleştiriyorum. Web uygulamalarında PHP ve SQL kullanıyorum. Dil modellerini değerlendirirken aynı soruyu farklı biçimlerde sorup yanıtları karşılaştırıyorum.
 
 Flipper Zero ve Flipper One için **GhostBoard R2** adlı bir kart üzerinde çalışıyorum. ESP32-C6 tabanlı bu kartın bağlantı şemasını, lehim kılavuzunu ve test günlüğünü hazırlıyorum. Sonuçları burada paylaşmayı planlıyorum.
 
 Flipper One için [test kapsamı çalışmasını](https://github.com/flipperdevices/flipperone-testing/issues/17) takip ediyorum. Bir testi tekrarlamak için hangi kartın, yazılım sürümünün ve ekipmanın gerektiğini belgelemek istiyorum.
-
-Geliştirdiğim **Doğal Yaşam** uygulamasıyla ziyaretçiler yerel haritadan yararlanarak parkta yollarını bulabiliyor ve gördükleri hayvanlar hakkında bilgi edinebiliyor.
 
 Mesleğe web siteleri geliştirerek ve sunucu kurarak başladım. Daha sonra mobil cihazlarda donanım ve bağlantı sorunlarını araştırdım. iOS ve macOS destek ekibini yönettim, ekibe katılan teknisyenlere eğitim verdim.
 
@@ -39,10 +37,6 @@ After restarting the board, I read the SPI pin assignments over USB and compared
 I left the read/write check open in my log. To close it, I need to write a file to the card, read it back, and compare the result with the original.
 
 </details>
-
-### Doğal Yaşam
-
-I built this app for park visitors. They can explore the park using a built-in map and read about the animals they see along the way.
 
 ## Open source interests
 
