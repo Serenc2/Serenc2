@@ -7,7 +7,7 @@ I work in security operations and hold the **Cisco Ethical Hacker** badge. When 
 
 Siber güvenlik alanında çalışıyorum ve **Cisco Ethical Hacker** rozetine sahibim. Bir uyarı geldiğinde ne olduğunu anlamak için farklı sistemlerin kayıtlarını karşılaştırıyorum. Düzenli raporları Python ile otomatikleştiriyorum. Web uygulamalarında PHP ve SQL kullanıyorum. Dil modellerini değerlendirirken aynı soruyu farklı biçimlerde sorup yanıtları karşılaştırıyorum.
 
-Flipper Zero ve Flipper One için **GhostBoard R2** adlı bir kart üzerinde çalışıyorum. ESP32-C6 tabanlı bu kartın bağlantı şemasını, lehim kılavuzunu ve test günlüğünü hazırlıyorum. Sonuçları burada paylaşmayı planlıyorum.
+[**Ghost Air**](https://github.com/Serenc2/Ghost-Air), Flipper Zero için geliştirdiğim ESP32-C6 tabanlı bir genişleme kartı. Kart, microSD modülüyle SX1262 LoRa radyosunu aynı SPI hattında birleştiriyor. Devre şemasını, montaj kılavuzunu, kaynak kodunu ve prototip test sonuçlarını GitHub üzerinden yayımladım.
 
 Flipper One için [test kapsamı çalışmasını](https://github.com/flipperdevices/flipperone-testing/issues/17) takip ediyorum. Bir testi tekrarlamak için hangi kartın, yazılım sürümünün ve ekipmanın gerektiğini belgelemek istiyorum.
 
@@ -15,7 +15,7 @@ Mesleğe web siteleri geliştirerek ve sunucu kurarak başladım. Daha sonra mob
 
 Kendi işimde özel tasarım ve 3B baskı siparişleriyle ilgileniyor, çevrimiçi mağazayı ve bütçeyi yönetiyorum.
 
-Siber güvenlik alanında MYK Seviye 5 belgem var. Daha önce ekonomi eğitimi aldım. Şu anda Küresel ve Uluslararası İlişkiler bölümünde İngilizce eğitim görüyorum.
+Siber güvenlik alanında MYK Seviye 5 belgem var.
 
 Ana dilim Türkçe. İngilizce konuşuyorum ve temel düzeyde Lehçe, Yunanca ve Almanca biliyorum.
 
@@ -25,9 +25,9 @@ Boş zamanlarımda elektro gitar çalıyorum. Konser ve festivallerde ses ve gö
 
 ## Projects
 
-### GhostBoard R2
+### [Ghost Air](https://github.com/Serenc2/Ghost-Air)
 
-GhostBoard is an ESP32-C6 board I'm working on for Flipper Zero and Flipper One. I've drawn the wiring diagram and put together a soldering guide. I plan to publish the build notes and test results here.
+I built Ghost Air as an ESP32-C6 expansion board for Flipper Zero. It connects a microSD module and an SX1262 LoRa radio to a shared SPI bus. I published the schematics, assembly guide, source code and prototype test results on GitHub.
 
 <details>
 <summary>From the bench log · Checking the SD card</summary>
@@ -58,13 +58,13 @@ I later moved into mobile support, diagnosing hardware and connectivity faults. 
 
 I also run a 3D design and printing business, managing custom orders, online sales, and the budget.
 
-## Education and languages
+## Credentials and languages
 
 <a href="https://www.credly.com/badges/0efe510b-dbef-4497-91cb-efba24a089db/public_url"><img src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png" alt="Cisco Ethical Hacker badge" width="100"></a>
 
 [Cisco Ethical Hacker](https://www.credly.com/badges/0efe510b-dbef-4497-91cb-efba24a089db/public_url) · December 2026
 
-I hold a **Level 5 MYK vocational qualification in cybersecurity**. I studied economics and am now studying Global and International Relations in English.
+I hold a **Level 5 MYK vocational qualification in cybersecurity**.
 
 Turkish is my first language. I also speak English and know some Polish, Greek, and German.
 
